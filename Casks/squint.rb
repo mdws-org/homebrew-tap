@@ -1,6 +1,6 @@
 cask "squint" do
-  version "0.10.0"
-  sha256 "4fc34a1fd9b629e67b48fbf402927b27798aae83dcad40869ef9405424e046f0"
+  version "0.10.1"
+  sha256 "8b0effdb41237480d707a3468937b9b30a51d7556a979b652b4b78514eb16a7b"
 
   url "https://github.com/mdws-org/squint/releases/download/v#{version}/Squint-#{version}.dmg"
   name "Squint"
