@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mdws-org/homebrew-tap/badge)](https://scorecard.dev/viewer/?uri=github.com/mdws-org/homebrew-tap)
+
 # mdws-org Homebrew tap
 
 Casks and formulae for software published by mdws-org.
